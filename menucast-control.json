@@ -1,9 +1,10 @@
 {
- "version": "1.9.2",
- "date": "2026-12-31",
- "notes": [
-  "Al elegir el contenido, el lápiz abre lo que quieras editar y luego vuelves a la lista.",
-  "El archivo que se descarga lleva el nombre y la versión.",
-  "Si una TV necesita actualizar su app, te lo dice y te explica cómo."
- ]
+  "version": "1.10.0",
+  "date": "2026-12-31",
+  "notes": [
+    "Botón \"Guardar\" al crear y editar. Las secuencias se siguen guardando solas.",
+    "\"Crear\" abre todo lo que puedes hacer, desde cualquier pestaña.",
+    "Botones y letras más grandes. En las secuencias, toca una fila para ver sus opciones.",
+    "\"Mostrar en la pantalla\", en lugar de \"Ponerlo en la TV\"."
+  ]
 }
