@@ -1,8 +1,9 @@
 {
- "version": "1.9.1",
+ "version": "1.9.2",
  "date": "2026-12-31",
  "notes": [
-  "Las páginas web se ven de verdad en la pantalla, al crear la app y al ver la secuencia.",
-  "Al cambiar el contenido de una pantalla, cada cosa está en su pestaña."
+  "Al elegir el contenido, el lápiz abre lo que quieras editar y luego vuelves a la lista.",
+  "El archivo que se descarga lleva el nombre y la versión.",
+  "Si una TV necesita actualizar su app, te lo dice y te explica cómo."
  ]
 }
